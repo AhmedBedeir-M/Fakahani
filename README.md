@@ -6,18 +6,12 @@ A Flutter grocery shopping app with a clean MVVM architecture.
 
 ## Screenshots
 
-<table>
-  <tr>
-    <td align="center"><b>Splash</b></td>
-    <td align="center"><b>Home</b></td>
-    <td align="center"><b>Search</b></td>
-  </tr>
-  <tr>
-    <td><img src="screenshots/splash.png" width="220"/></td>
-    <td><img src="screenshots/home.png" width="220"/></td>
-    <td><img src="screenshots/search.png" width="220"/></td>
-  </tr>
-</table>
+![App Screenshot](assets/screenshots/1.png)
+![App Screenshot](assets/screenshots/2.png)
+![App Screenshot](assets/screenshots/3.png)
+![App Screenshot](assets/screenshots/4.png)
+![App Screenshot](assets/screenshots/5.png)
+![App Screenshot](assets/screenshots/6.png)
 
 ---
 
